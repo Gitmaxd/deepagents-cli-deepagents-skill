@@ -158,7 +158,7 @@ const init = defineCommand({
 const main = defineCommand({
   meta: {
     name: 'deepagents-cli-deepagents-skill',
-    version: '0.1.0',
+    version: '0.1.1',
     description: 'Deep Agents CLI skill for LangGraph Deep Agents',
   },
   subCommands: {
